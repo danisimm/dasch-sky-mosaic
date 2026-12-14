@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(.venv\\\\Scripts\\\\python.exe \"C:\\\\Users\\\\SeamlessAstronomy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\989817813808\\\\scratchpad\\\\test_lambda_approx.py\")",
+      "PowerShell(.venv\\\\Scripts\\\\python.exe \"C:\\\\Users\\\\SeamlessAstronomy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\989817813808\\\\scratchpad\\\\test_approx_match.py\" 2>$null)"
+    ]
+  }
+}
